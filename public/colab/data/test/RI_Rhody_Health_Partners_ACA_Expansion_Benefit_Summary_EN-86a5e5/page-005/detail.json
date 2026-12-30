@@ -1,0 +1,1 @@
+[{"round": 1, "reader": "pymupdf", "verdict": "rebuild", "edits": [], "refused": null, "left_over": ["The table has been flattened into a sequence of paragraphs; the Benefit and Coverage columns are not preserved as rows."]}, {"round": 1, "reader": "docling", "verdict": "match", "edits": [], "refused": null, "left_over": []}]

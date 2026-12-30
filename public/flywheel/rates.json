@@ -1,0 +1,14 @@
+[
+{"set": "dev", "version": "w0", "pages": 373, "done": 373, "wrong": 92, "fixed": 0, "broken": 0, "low": 0.12468193384223919, "high": 0.36923076923076925, "unread": 2, "kinds": {"table": [54, 214], "both": [13, 54], "words": [6, 29], "garbled": [11, 45], "scan": [8, 31]}},
+{"set": "real", "version": "w0", "pages": 100, "done": 100, "pass": 32},
+{"set": "dev", "version": "w0b", "pages": 373, "done": 373, "wrong": 92, "fixed": 0, "broken": 0, "low": 0.12468193384223919, "high": 0.36923076923076925, "unread": 2, "kinds": {"table": [54, 214], "both": [13, 54], "words": [6, 29], "garbled": [11, 45], "scan": [8, 31]}},
+{"set": "real", "version": "w0b", "pages": 100, "done": 0, "pass": null},
+{"set": "dev", "version": "w1", "pages": 373, "done": 373, "wrong": 75, "fixed": 29, "broken": 12, "low": 0.10869565217391304, "high": 0.31137724550898205, "unread": 1, "kinds": {"table": [38, 214], "both": [13, 54], "words": [7, 29], "garbled": [9, 45], "scan": [8, 31]}},
+{"set": "real", "version": "w1", "pages": 100, "done": 100, "pass": 30},
+{"set": "dev", "version": "w2", "pages": 373, "done": 373, "wrong": 70, "fixed": 32, "broken": 10, "low": 0.09798270893371758, "high": 0.30422535211267604, "unread": 1, "kinds": {"table": [32, 214], "both": [14, 54], "words": [7, 29], "garbled": [9, 45], "scan": [8, 31]}},
+{"set": "real", "version": "w2", "pages": 100, "done": 100, "pass": 37},
+{"set": "test", "version": "w0", "pages": 372, "done": 372, "wrong": 73, "low": 0.12228260869565218, "high": 0.304},
+{"set": "test", "version": "w2", "pages": 372, "done": 372, "wrong": 63, "low": 0.0975609756097561, "high": 0.2693156732891832},
+{"set": "end", "finished": true, "best": "w2", "baseline": 92.0, "success": false, "chance": 0.0004703370141214691, "test_chance": 0.055092082591727376, "same_answers": 373},
+{"set": "saved", "at": 1798251167.9418368}
+]

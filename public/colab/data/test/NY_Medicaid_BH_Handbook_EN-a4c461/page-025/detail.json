@@ -1,0 +1,1 @@
+[{"round": 1, "reader": "pymupdf", "verdict": "fix", "edits": [{"op": "type", "id": "b8", "type": "paragraph"}, {"op": "text", "id": "b9", "text": "UnitedHealthcare Community Plan Attn: Member Services – Member Notices P.O. Box 30753"}], "refused": [], "left_over": []}, {"round": 2, "reader": "pymupdf", "verdict": "match", "edits": [], "refused": null, "left_over": []}]

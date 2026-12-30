@@ -1,0 +1,1 @@
+[{"round": 1, "reader": "pymupdf", "verdict": "fix", "edits": [{"op": "type", "id": "b16", "type": "heading", "level": 2}, {"op": "type", "id": "b19", "type": "footer"}], "refused": [], "left_over": []}, {"round": 2, "reader": "pymupdf", "verdict": "match", "edits": [], "refused": null, "left_over": []}]
